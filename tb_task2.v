@@ -46,9 +46,7 @@ module tb_task1;
         read_addr = 0;
         expected_data = 0;
 
-        // --------------------------------
-        // TEST 1: WRITE ADDRESS 10
-        // --------------------------------
+  
 
         @(negedge clk);
 
@@ -74,10 +72,7 @@ module tb_task1;
             $display("FAIL: Address 10, Expected = %h, Received = %h",
                      expected_data, read_data);
 
-        // --------------------------------
-        // TEST 2: WRITE ADDRESS 20
-        // --------------------------------
-
+      
         @(negedge clk);
 
         read_en = 0;
